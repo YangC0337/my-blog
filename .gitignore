@@ -1,0 +1,4 @@
+node\_modules/
+.DS\_Store
+public/
+.deploy\_git/
